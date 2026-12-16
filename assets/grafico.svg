@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+  <rect width="880" height="500" rx="24" fill="#06121f"/>
+  <text x="48" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#eaf4ff">Oferta × demanda: onde as curvas se cruzam</text>
+  <text x="48" y="74" font-family="sans-serif" font-size="14" fill="#7aa7cc">mercado fictício da demo · ARA 144 Economia Essencial</text>
+  <line x1="90" y1="420" x2="820" y2="420" stroke="#1e3a56" stroke-width="2"/>
+  <line x1="90" y1="420" x2="90" y2="80" stroke="#1e3a56" stroke-width="2"/>
+  <path d="M 90.0 80.0 L 715.7 420.0" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 90.0 382.2 L 767.9 136.7" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+  <line x1="423.7" y1="261.3" x2="423.7" y2="420" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="90" y1="261.3" x2="423.7" y2="261.3" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="423.7" cy="261.3" r="9" fill="#facc15" stroke="#06121f" stroke-width="3"/>
+  <text x="439.7" y="247.3" font-family="sans-serif" font-size="19" font-weight="bold" fill="#fde68a">equilíbrio: R$ 28.00 · 64 un.</text>
+  <text x="413.3" y="125.3" font-family="sans-serif" font-size="17" font-weight="bold" fill="#38bdf8">demanda Qd = 120 − 2P</text>
+  <text x="548.9" y="159.3" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">oferta Qs = −20 + 3P</text>
+  <text x="710" y="452" font-family="sans-serif" font-size="14" fill="#7aa7cc">quantidade →</text>
+  <text x="30" y="250" font-family="sans-serif" font-size="14" fill="#7aa7cc" transform="rotate(-90 30 250)">preço (R$) →</text>
+</svg>

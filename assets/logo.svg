@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="36" fill="#06121f"/>
+  <path d="M28 34 L118 116" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M34 118 L126 40" stroke="#34d399" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="80" cy="76" r="11" fill="#facc15" stroke="#06121f" stroke-width="3"/>
+  <text x="80" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#eaf4ff">ARA 144</text>
+</svg>
